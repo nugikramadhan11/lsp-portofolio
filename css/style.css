@@ -284,6 +284,13 @@ section {
   color: var(--primary);
 }
 
+.badge-icon {
+  width: 14px;
+  height: 14px;
+  margin-right: 4px;
+  vertical-align: -3px;
+}
+
 /* ============================================
    FOOTER
    ============================================ */
@@ -298,6 +305,18 @@ footer {
 footer a {
   color: var(--primary);
   font-weight: 500;
+}
+
+.overview-icon {
+  width: 32px;
+  height: 32px;
+  margin-bottom: 12px;
+  color: var(--primary);
+}
+
+.overview-icon svg {
+  width: 28px;
+  height: 28px;
 }
 
 /* ============================================
@@ -330,6 +349,12 @@ footer a {
   font-weight: 500;
   color: var(--text-mid);
   margin-bottom: 18px;
+}
+
+.hero-tag-icon {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
 }
 
 .hero-tag::before {
@@ -516,6 +541,23 @@ footer a {
   box-shadow: var(--shadow);
 }
 
+.education-icon {
+  width: 44px;
+  height: 44px;
+  background: var(--primary-light);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.education-icon svg {
+  width: 22px;
+  height: 22px;
+  color: var(--primary);
+}
+
 .edu-card h4 {
   font-size: 15px;
   font-weight: 700;
@@ -565,8 +607,13 @@ footer a {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 20px;
   margin-bottom: 14px;
+}
+
+.skill-category-icon svg {
+  width: 21px;
+  height: 21px;
+  color: var(--primary);
 }
 
 .skill-category h4 {
@@ -625,8 +672,13 @@ footer a {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 18px;
   flex-shrink: 0;
+}
+
+.org-icon svg {
+  width: 22px;
+  height: 22px;
+  color: var(--primary);
 }
 
 .org-info h4 {
@@ -730,7 +782,6 @@ footer a {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 48px;
   overflow: hidden;
 }
 
@@ -823,8 +874,13 @@ footer a {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 18px;
   flex-shrink: 0;
+}
+
+.contact-icon svg {
+  width: 20px;
+  height: 20px;
+  color: var(--primary);
 }
 
 .contact-item-label {
@@ -862,6 +918,14 @@ footer a {
   transition: all var(--transition);
   background: var(--white);
   cursor: pointer;
+}
+
+.social-icon {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  vertical-align: middle;
 }
 
 .social-btn:hover {
