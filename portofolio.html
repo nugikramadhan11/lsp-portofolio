@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio – Hikmawan Nugie</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo"><span>Nugie</span>.dev</a>
+      <ul class="nav-links">
+        <li><a href="index.html"       class="nav-link">Beranda</a></li>
+        <li><a href="tentang.html"     class="nav-link">Tentang Saya</a></li>
+        <li><a href="portofolio.html"  class="nav-link">Portofolio</a></li>
+        <li><a href="kontak.html"      class="nav-link">Kontak</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html"       class="nav-link">Beranda</a>
+      <a href="tentang.html"     class="nav-link">Tentang Saya</a>
+      <a href="portofolio.html"  class="nav-link">Portofolio</a>
+      <a href="kontak.html"      class="nav-link">Kontak</a>
+    </div>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <!-- PAGE HERO -->
+    <section class="portfolio-hero">
+      <div class="container">
+        <span class="section-label">Karya & Proyek</span>
+        <h1 class="section-title" style="font-size: 32px; margin-left: auto; margin-right: auto;">Portofolio Saya</h1>
+        <p class="section-desc" style="margin-bottom: 0;">
+          Beberapa proyek yang mencerminkan variasi kemampuan saya — dari pengembangan aplikasi,
+          desain sistem, hingga teknologi dengan dampak nyata.
+        </p>
+      </div>
+    </section>
+
+    <!-- FILTER + PROJECTS -->
+    <section style="background: var(--bg);">
+      <div class="container">
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="web">Web Development</button>
+          <button class="filter-btn" data-filter="system">Sistem Informasi</button>
+          <button class="filter-btn" data-filter="tech">Teknologi</button>
+        </div>
+
+        <!-- Project Grid -->
+        <div class="projects-grid">
+
+          <!-- Project 1: Klinik Jati Asih Medika -->
+          <div class="project-card" data-category="system">
+            <div class="project-thumb" style="padding: 0; overflow: hidden;">
+              <img src="assets/img/projects/klinik.png" alt="Klinik Jati Asih Medika"
+                   style="width:100%; height:100%; object-fit:cover;" onerror="this.parentElement.style.background='linear-gradient(135deg,#dcfce7,#bbf7d0)'; this.style.display='none'; this.parentElement.innerHTML+='🏥';" />
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="badge" style="background: #f0fdf4; color: #16a34a;">Sistem Informasi</span>
+                <span class="badge" style="background: #fefce8; color: #ca8a04;">Web App</span>
+              </div>
+              <h3>Manajemen Proyek Klinik Jati Asih Medika</h3>
+              <p>
+                Sistem komprehensif untuk manajemen dan pelaporan klinik. Memudahkan pencatatan data
+                pasien, pengelolaan laporan medis, serta monitoring operasional klinik secara terstruktur.
+              </p>
+            </div>
+            <div class="project-footer">
+              <a href="https://mproyek-klinik-jatiasihmedika.vercel.app/" target="_blank" class="btn btn-primary" style="font-size: 12.5px; padding: 6px 14px;">Live Demo →</a>
+            </div>
+          </div>
+
+          <!-- Project 2: Tokoku Digital -->
+          <div class="project-card" data-category="web">
+            <div class="project-thumb" style="padding: 0; overflow: hidden;">
+              <img src="assets/img/projects/tokoku.png" alt="Tokoku Digital"
+                   style="width:100%; height:100%; object-fit:cover;" onerror="this.parentElement.style.background='linear-gradient(135deg,#dbeafe,#bfdbfe)'; this.style.display='none'; this.parentElement.innerHTML+='🛒';" />
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="badge" style="background: #fdf4ff; color: #9333ea;">Web Development</span>
+                <span class="badge" style="background: #fff7ed; color: #ea580c;">Technopreneurship</span>
+              </div>
+              <h3>Tokoku Digital – Platform UMKM</h3>
+              <p>
+                Platform digital untuk membantu UMKM kecil dalam mengelola dan memasarkan produk
+                secara online. Dikembangkan sebagai proyek tugas technopreneurship dengan pendekatan
+                solusi nyata bagi pelaku usaha kecil.
+              </p>
+            </div>
+            <div class="project-footer">
+              <a href="https://tokoku-digital.vercel.app/" target="_blank" class="btn btn-primary" style="font-size: 12.5px; padding: 6px 14px;">Live Demo →</a>
+            </div>
+          </div>
+
+          <!-- Project 3: Dunia Buku -->
+          <div class="project-card" data-category="web">
+            <div class="project-thumb" style="padding: 0; overflow: hidden;">
+              <img src="assets/img/projects/dunia-buku.png" alt="Dunia Buku"
+                   style="width:100%; height:100%; object-fit:cover;" onerror="this.parentElement.style.background='linear-gradient(135deg,#f3e8ff,#e9d5ff)'; this.style.display='none'; this.parentElement.innerHTML+='📚';" />
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="badge" style="background: #fdf4ff; color: #9333ea;">Web Development</span>
+                <span class="badge" style="background: #eff6ff; color: #2563eb;">Library</span>
+              </div>
+              <h3>Dunia Buku – Perpustakaan Online</h3>
+              <p>
+                Aplikasi perpustakaan digital berbasis web yang memungkinkan pengguna menjelajahi,
+                mencari, dan mengelola koleksi buku secara online dengan antarmuka yang bersih
+                dan mudah digunakan.
+              </p>
+            </div>
+            <div class="project-footer">
+              <a href="https://dunia-buku.vercel.app/" target="_blank" class="btn btn-primary" style="font-size: 12.5px; padding: 6px 14px;">Live Demo →</a>
+            </div>
+          </div>
+
+          <!-- Project 4: WaspadaKu -->
+          <div class="project-card" data-category="web">
+            <div class="project-thumb" style="padding: 0; overflow: hidden;">
+              <img src="assets/img/projects/waspada-ku.png" alt="WaspadaKu"
+                   style="width:100%; height:100%; object-fit:cover;" onerror="this.parentElement.style.background='linear-gradient(135deg,#fefce8,#fef08a)'; this.style.display='none'; this.parentElement.innerHTML+='🌦️';" />
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="badge" style="background: #fefce8; color: #ca8a04;">Web Development</span>
+                <span class="badge" style="background: #f0fdf4; color: #16a34a;">API · BMKG</span>
+              </div>
+              <h3>WaspadaKu – Info Cuaca & Gempa BMKG</h3>
+              <p>
+                Aplikasi web pemantauan cuaca dan gempa bumi berbasis data API real-time dari BMKG.
+                Menampilkan informasi cuaca terkini, potensi gempa, dan peringatan bencana alam
+                secara akurat dan cepat.
+              </p>
+            </div>
+            <div class="project-footer">
+              <a href="https://waspada-ku.vercel.app/" target="_blank" class="btn btn-primary" style="font-size: 12.5px; padding: 6px 14px;">Live Demo →</a>
+            </div>
+          </div>
+
+          <!-- Project 5: NumBot -->
+          <div class="project-card" data-category="tech">
+            <div class="project-thumb" style="padding: 0; overflow: hidden; background: #dbeafe;">
+              <img src="assets/img/projects/numbot.jpg" alt="NumBot"
+                   style="width:100%; height:100%; object-fit:cover;" onerror="this.style.display='none'; this.parentElement.innerHTML='🤖'; this.parentElement.style.fontSize='48px';" />
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="badge">Penelitian</span>
+                <span class="badge" style="background: #eff6ff; color: #2563eb;">Ed-Tech</span>
+              </div>
+              <h3>NumBot – Numeric Multisensory Learning Robot</h3>
+              <p>
+                Alat bantu belajar berhitung untuk siswa kelas awal SD yang membutuhkan dukungan
+                numerasi. NumBot memadukan tampilan layar, petunjuk suara, dan blok angka fisik yang
+                dapat dipegang serta disusun oleh anak — pendekatan multisensori yang interaktif.
+              </p>
+            </div>
+            <div class="project-footer">
+              <span class="btn btn-outline" style="font-size: 12.5px; padding: 6px 14px; opacity: 0.55; cursor: default;">Penelitian</span>
+            </div>
+          </div>
+
+          <!-- Project 6: Kampung Pancasila -->
+          <div class="project-card" data-category="system">
+            <div class="project-thumb" style="padding: 0; overflow: hidden; background: #f3e8ff;">
+              <img src="assets/img/projects/kampung-pancasila.jpg" alt="Kampung Pancasila Digital Tracking"
+                   style="width:100%; height:100%; object-fit:cover;" onerror="this.style.display='none'; this.parentElement.innerHTML='🗺️'; this.parentElement.style.fontSize='48px';" />
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="badge" style="background: #fdf4ff; color: #9333ea;">Sistem Informasi</span>
+                <span class="badge" style="background: #eff6ff; color: #2563eb;">Monitoring</span>
+              </div>
+              <h3>Kampung Pancasila Digital Tracking</h3>
+              <p>
+                Sistem monitoring dan evaluasi digital untuk program Kampung Pancasila Kota Surabaya.
+                Memungkinkan ASN, atasan, dan admin memantau progress, verifikasi branding, serta
+                analisis data wilayah secara real-time berbasis peran.
+              </p>
+            </div>
+            <div class="project-footer">
+              <span class="btn btn-outline" style="font-size: 12.5px; padding: 6px 14px; opacity: 0.55; cursor: default;">Preview</span>
+            </div>
+          </div>
+
+        </div>
+        <!-- End Grid -->
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section style="text-align: center; background: var(--white);">
+      <div class="container" style="max-width: 520px;">
+        <span class="section-label">Hubungi</span>
+        <h2 class="section-title">Punya Proyek yang Menarik?</h2>
+        <p class="section-desc" style="margin-left: auto; margin-right: auto;">
+          Saya terbuka untuk kolaborasi proyek, magang, maupun diskusi terkait teknologi dan sistem informasi.
+        </p>
+        <a href="kontak.html" class="btn btn-primary" style="font-size: 15px; padding: 12px 28px;">Hubungi Saya →</a>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2025 Hikmawan Nugie Ramadhan · <a href="mailto:nugikramadhan11@gmail.com">nugikramadhan11@gmail.com</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

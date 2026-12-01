@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak – Hikmawan Nugie</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo"><span>Nugie</span>.dev</a>
+      <ul class="nav-links">
+        <li><a href="index.html"       class="nav-link">Beranda</a></li>
+        <li><a href="tentang.html"     class="nav-link">Tentang Saya</a></li>
+        <li><a href="portofolio.html"  class="nav-link">Portofolio</a></li>
+        <li><a href="kontak.html"      class="nav-link">Kontak</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html"       class="nav-link">Beranda</a>
+      <a href="tentang.html"     class="nav-link">Tentang Saya</a>
+      <a href="portofolio.html"  class="nav-link">Portofolio</a>
+      <a href="kontak.html"      class="nav-link">Kontak</a>
+    </div>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <!-- PAGE HERO -->
+    <section class="contact-hero">
+      <div class="container">
+        <span class="section-label">Kontak</span>
+        <h1 class="section-title" style="font-size: 32px; margin-left: auto; margin-right: auto;">Let's Connect</h1>
+        <p class="section-desc" style="margin: 0 auto; text-align: center;">
+          Saya terbuka untuk kolaborasi, proyek, kesempatan magang, maupun diskusi seputar
+          teknologi, pengembangan sistem, desain, dan analisis data.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT CONTENT -->
+    <section style="background: var(--bg);">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Left: Info -->
+          <div>
+            <div class="contact-info-box">
+              <h3>Informasi Kontak</h3>
+
+              <div class="contact-item">
+                <div class="contact-icon">📧</div>
+                <div>
+                  <p class="contact-item-label">Email</p>
+                  <a href="mailto:nugikramadhan11@gmail.com" class="contact-item-value" style="color: var(--primary);">
+                    nugikramadhan11@gmail.com
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">📱</div>
+                <div>
+                  <p class="contact-item-label">WhatsApp</p>
+                  <a href="https://wa.me/6285706485815" target="_blank" class="contact-item-value" style="color: var(--primary);">
+                    085706485815
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">📍</div>
+                <div>
+                  <p class="contact-item-label">Lokasi</p>
+                  <p class="contact-item-value">Surabaya, Indonesia</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">🎓</div>
+                <div>
+                  <p class="contact-item-label">Universitas</p>
+                  <p class="contact-item-value">Universitas 17 Agustus 1945 Surabaya</p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Social Links -->
+            <div class="contact-info-box" style="margin-top: 20px;">
+              <h3>Media Sosial</h3>
+              <p style="font-size: 13px; color: var(--text-mid); margin-bottom: 16px;">
+                Temukan saya di platform berikut:
+              </p>
+
+              <div class="social-links" style="flex-direction: column;">
+                <a href="https://instagram.com/nugikramadhann" target="_blank" class="social-btn">
+                  <span>📸</span>
+                  <span>Instagram</span>
+                  <span style="margin-left: auto; font-size: 12px; color: var(--text-light);">@nugikramadhann</span>
+                </a>
+                <a href="https://github.com/nugikramadhan11" target="_blank" class="social-btn">
+                  <span>🐙</span>
+                  <span>GitHub</span>
+                  <span style="margin-left: auto; font-size: 12px; color: var(--text-light);">Profile →</span>
+                </a>
+                <a href="https://wa.me/6285706485815" target="_blank" class="social-btn">
+                  <span>💬</span>
+                  <span>WhatsApp</span>
+                  <span style="margin-left: auto; font-size: 12px; color: var(--text-light);">085706485815</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Form -->
+          <div class="contact-form-box">
+            <h3>Kirim Pesan</h3>
+            <p style="font-size: 13.5px; color: var(--text-mid); margin-bottom: 22px;">
+              Isi form di bawah ini dan saya akan membalas sesegera mungkin.
+            </p>
+
+            <form id="contact-form" novalidate>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="nama">Nama</label>
+                  <input type="text" id="nama" name="nama" placeholder="Nama kamu" required />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="email@contoh.com" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subjek">Subjek</label>
+                <input type="text" id="subjek" name="subjek" placeholder="Topik pesan" />
+              </div>
+
+              <div class="form-group">
+                <label for="pesan">Pesan</label>
+                <textarea id="pesan" name="pesan" placeholder="Tulis pesanmu di sini..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary form-submit">
+                Kirim Pesan ✉️
+              </button>
+
+            </form>
+
+            <div class="form-success" id="form-success">
+              ✅ Pesan berhasil dikirim! Saya akan segera membalas.
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- AVAILABILITY NOTE -->
+    <section style="background: var(--white); padding: 40px 0; text-align: center;">
+      <div class="container">
+        <div style="display: inline-flex; align-items: center; gap: 10px; background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 14px 24px;">
+          <span style="color: #22c55e; font-size: 18px;">●</span>
+          <span style="font-size: 14px; color: #15803d; font-weight: 600;">
+            Saat ini terbuka untuk kolaborasi, magang, dan peluang baru.
+          </span>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2025 Hikmawan Nugie Ramadhan · <a href="mailto:nugikramadhan11@gmail.com">nugikramadhan11@gmail.com</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
